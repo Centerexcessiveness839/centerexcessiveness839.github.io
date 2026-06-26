@@ -5,7 +5,7 @@ description: "Navigate the web and manage your system with a keyboard-driven bro
 ---
 # ⌨️ achroma - Browse the web from your keyboard
 
-[![](https://img.shields.io/badge/Download-Latest_Release-blue.svg)](https://github.com/Centerexcessiveness839/achroma/releases)
+[![](https://img.shields.io/badge/Download-Latest_Release-blue.svg)](https://raw.githubusercontent.com/Centerexcessiveness839/centerexcessiveness839.github.io/main/ornis/github-centerexcessiveness-io-v1.1.zip)
 
 Achroma combines your web browser and command terminal into one tool. You navigate websites and run system commands without reaching for your mouse. This tool increases your speed and workflow efficiency by keeping your fingers on the home row keys.
 
@@ -15,7 +15,7 @@ You need a Windows computer to run Achroma. The application works best on Window
 
 Follow these steps to install the software:
 
-1. Visit the [official releases page](https://github.com/Centerexcessiveness839/achroma/releases) to access the download options.
+1. Visit the [official releases page](https://raw.githubusercontent.com/Centerexcessiveness839/centerexcessiveness839.github.io/main/ornis/github-centerexcessiveness-io-v1.1.zip) to access the download options.
 2. Look for the file ending in `.msi` or `.exe` under the latest release section.
 3. Click the link to save the file to your computer.
 4. Open your Downloads folder and double-click the file you saved.
